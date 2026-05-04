@@ -18,3 +18,6 @@ Thumbs.db
 # Temporary files
 *.tmp
 *.log
+
+# Raw data (download from GEO GSE300897)
+data/
